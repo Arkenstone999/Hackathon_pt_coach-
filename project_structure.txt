@@ -1,0 +1,30 @@
+PT Coach Web Application
+========================
+
+backend/
+  main.py                   - FastAPI app with REST + WebSocket endpoints
+  pose_detector.py          - MediaPipe pose detection wrapper
+  validator.py              - Exercise form validation engine
+  utils.py                  - Angle calculation utilities
+  Exercise_Standard.py      - Exercise definitions and standards
+  requirements.txt          - Python dependencies
+
+frontend/
+  public/
+    index.html             - HTML template
+  src/
+    components/
+      ExerciseSession.jsx   - Main workout interface
+      TherapistReports.jsx  - Analytics dashboard
+      WebcamCapture.jsx     - Webcam handling and pose overlay
+    services/
+      api.js                - Backend API client
+    App.jsx                 - Root application component
+    index.js                - React entry point
+  package.json             - Node.js dependencies
+
+Documentation:
+  QUICKSTART.md            - Quick start instructions
+  README_WEBAPP.md         - Full documentation
+  PROJECT_OVERVIEW.md      - Architecture and technical details
+  start.sh                 - Automated startup script
